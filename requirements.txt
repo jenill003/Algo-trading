@@ -1,0 +1,44 @@
+# ============================================
+# INCOME MACHINE — Dependencies
+# ============================================
+
+# Core Data & Computation
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+statsmodels>=0.14.0
+
+# Zerodha Kite Connect
+kiteconnect>=5.0.1
+
+# Environment
+python-dotenv>=1.0.1
+
+# Technical Analysis
+pandas-ta>=0.3.14b1
+
+# Market Data (FREE)
+yfinance>=0.2.30
+
+# Database
+duckdb>=0.9.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.7.0
+
+# Web Dashboard
+fastapi>=0.104.0
+uvicorn>=0.24.0
+jinja2>=3.1.0
+websockets>=12.0
+
+# Utilities
+loguru>=0.7.0
+schedule>=1.2.0
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0

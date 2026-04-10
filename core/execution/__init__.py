@@ -1,0 +1,1 @@
+"""Core execution package — the hands of Income Machine."""
